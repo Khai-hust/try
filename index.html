@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body style="height: 10000px;" class="body">
+    <header class="header">
+        <img src="./img/img1.png" alt="logo" class="header__logo">
+    </header>
+    <main class="main3">
+        <section class="main3__container">
+            <div class="main3__left">
+                <div class="main3__alert--3s"></div>
+                <h3 class="main3__alert">Chơi Caro với mình nhé !</h3>
+                <p class="main3__alert--score">Tỷ số : <strong class="main3__score">0:0</strong></p>
+                <p class="main3__rule">X : người chơi 1 ----------------------- O : người chơi 2</p>
+            </div>
+            <div class="main3__caro">
+                <button class="main3__player main3__first--player">X chơi trước</button>
+                <button class="main3__player main3__second--player">O chơi trước</button>
+                <div class="main3__caro--button">
+                    <button class="main3__button" style="height: 70px;width: 70px;"></button>
+                    <button class="main3__button" style="height: 70px;width: 70px;"></button>
+                    <button class="main3__button" style="height: 70px;width: 70px;"></button>
+                    <button class="main3__button" style="height: 70px;width: 70px;"></button>
+                    <button class="main3__button" style="height: 70px;width: 70px;"></button>
+                    <button class="main3__button" style="height: 70px;width: 70px;"></button>
+                    <button class="main3__button" style="height: 70px;width: 70px;"></button>
+                    <button class="main3__button" style="height: 70px;width: 70px;"></button>
+                    <button class="main3__button" style="height: 70px;width: 70px;"></button>
+                </div>
+                <button class="main3__reset" style="margin-top: 20px;">Reset</button>
+            </div>
+        </section>
+    </main>
+    <main class="main1">
+        <div class="main1__container">
+            <div class="main1__calculator">
+                <h3 class="main1__announce">Máy tính casio</h3>
+                <div class="main1__calculator--new">
+                    <p style="font-family: 'Chewy', cursive; color: aquamarine;">máy tính của Khải</p>
+                    <input type="text" name="text" id="text" readonly class="main1__input" style="height: 35px;">
+                    <div class="main1__calculator--button--calculator">
+                        <button class="main1__calculator--button">AC</button>
+                        <button class="main1__calculator--button">Ans</button>
+                        <button class="main1__calculator--button">%</button>
+                        <button class="main1__calculator--button">÷</button>
+                        <button class="main1__calculator--button">7</button>
+                        <button class="main1__calculator--button">8</button>
+                        <button class="main1__calculator--button">9</button>
+                        <button class="main1__calculator--button">*</button>
+                        <button class="main1__calculator--button">4</button>
+                        <button class="main1__calculator--button">5</button>
+                        <button class="main1__calculator--button">6</button>
+                        <button class="main1__calculator--button">-</button>
+                        <button class="main1__calculator--button">1</button>
+                        <button class="main1__calculator--button">2</button>
+                        <button class="main1__calculator--button">3</button>
+                        <button class="main1__calculator--button">+</button>
+                        <button class="main1__calculator--button">0</button>
+                        <button class="main1__calculator--button">.</button>
+                        <button class="main1__calculator--button">=</button>
+                    </div>
+                </div>
+            </div>
+            <div class="main1__time--limit">
+                <h3 class="main1__announce">đồng hồ đếm ngược (m)</h3>
+                <form action="time" class="main1__time--form">
+                    <label for="time" class="main1__time--label">Bạn chọn thời gian :</label>
+                    <input type="text" name="time" id="time" class="main1__time--input">
+                    <input type="submit" value="Submit" class="main1__time--button">
+                </form>
+                <div class="main1__time--container">
+                    <div class="main1__time--box">
+                        <p class="main1__time" style="font-size: 30px; font-family: 'Luckiest Guy', cursive;">hello</p>
+                    </div>
+                    <button class="main1__time--icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                            <path
+                                d="M544 160C544 124.7 515.3 96 480 96L160 96C124.7 96 96 124.7 96 160L96 480C96 515.3 124.7 544 160 544L480 544C515.3 544 544 515.3 544 480L544 160zM416 320C416 326.7 413.2 333 408.3 337.6L296.3 441.6C289.3 448.1 279.1 449.8 270.4 446C261.7 442.2 256 433.5 256 424L256 216C256 206.5 261.7 197.8 270.4 194C279.1 190.2 289.3 191.9 296.3 198.4L408.3 302.4C413.2 306.9 416 313.3 416 320z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <main class="main4">
+        <div class="main4__container">
+            <p class="main4__score">Tổng điểm : <strong class="main4__strong" style="margin-left: 10px;font-size: larger;">0</strong></p>
+            <div class="main4__revoke">
+                <div class="triangle"></div>
+            </div>
+        </div>
+        <div class="main4__button">
+        </div>
+    </main>
+    <main class="main2">
+        <div class="main2__container">
+            <div class="main2__background">
+                <h3 class="main2__background--color"
+                    style="font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
+                    Mã màu bạn muốn</h3>
+                <button class="main2__background--button">Click để đổi màu nền</button>
+            </div>
+            <div class="main2__quiz">
+                <div class="main2__quiz--container">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="main2__back--next main2__back">
+                        <path
+                            d="M73.4 297.4C60.9 309.9 60.9 330.2 73.4 342.7L233.4 502.7C245.9 515.2 266.2 515.2 278.7 502.7C291.2 490.2 291.2 469.9 278.7 457.4L173.3 352L544 352C561.7 352 576 337.7 576 320C576 302.3 561.7 288 544 288L173.3 288L278.7 182.6C291.2 170.1 291.2 149.8 278.7 137.3C266.2 124.8 245.9 124.8 233.4 137.3L73.4 297.3z" />
+                    </svg>
+                    <h2 class="main2__quiz--h2" style="font-family: 'Comic Neue', cursive;">Câu hỏi vui vẻ</h2>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="main2__back--next main2__next">
+                        <path
+                            d="M566.6 342.6C579.1 330.1 579.1 309.8 566.6 297.3L406.6 137.3C394.1 124.8 373.8 124.8 361.3 137.3C348.8 149.8 348.8 170.1 361.3 182.6L466.7 288L96 288C78.3 288 64 302.3 64 320C64 337.7 78.3 352 96 352L466.7 352L361.3 457.4C348.8 469.9 348.8 490.2 361.3 502.7C373.8 515.2 394.1 515.2 406.6 502.7L566.6 342.7z" />
+                    </svg>
+                </div>
+                <div class="main2__quiz--box">
+                </div>
+                <button class="main2__submit"
+                    style="width: 85px;height: 35px;border-radius: 13px;margin-left: 70%; cursor: pointer;">Submit</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- -------------------------js------------------------- -->
+    <script src="./main.js"></script>
+</body>
+
+</html>

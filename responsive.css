@@ -1,0 +1,86 @@
+@media (max-width: 1240px) and (min-width: 948px) {
+  .main4__button {
+    display: grid;
+    margin-top: 50px;
+    margin-bottom: 30px;
+    grid-template-columns: repeat(8, 70px);
+    grid-template-rows: 17;
+  }
+}
+@media (max-width: 947.98px) and (min-width: 690px) {
+  .main2__container {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(2, 440px);
+  }
+  .main2__background {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .main2__quiz {
+    margin-left: auto;
+    margin-right: auto;
+    width: 70%;
+    padding: 0 20px;
+  }
+  .main3__container {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 50px;
+  }
+  .main4__button {
+    display: grid;
+    margin-top: 50px;
+    margin-bottom: 30px;
+    grid-template-columns: repeat(8, 70px);
+    grid-template-rows: 17;
+  }
+}
+@media (max-width: 689.98px) {
+  .main1__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .main1__calculator {
+    width: 80%;
+  }
+  .main1__time--limit {
+    width: 90%;
+  }
+  .main2__container {
+    display: grid;
+    grid-template-columns: 1;
+    grid-template-rows: repeat(2, 440px);
+  }
+  .main2__background {
+    margin-left: auto;
+    margin-right: auto;
+    width: 70%;
+  }
+  .main2__quiz {
+    margin-left: auto;
+    margin-right: auto;
+    width: 70%;
+    height: 150%;
+    padding: 0 20px;
+  }
+  .main2__quiz--box--s {
+    display: flex;
+    flex-direction: column;
+  }
+  .main3__container {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 100px;
+  }
+  .main3__rule {
+    display: none;
+  }
+  .main3__caro {
+    margin-left: 10%;
+  }
+  .main4__button {
+    display: none;
+  }
+}

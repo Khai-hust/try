@@ -1,0 +1,8 @@
+// khi for mà gán button : chạy nhanh nên có thể khi mình click 2 lần liên tiếp thì sẽ ko phải i=1;i=2 với tốc độ của mình thì là i=1;i=1000000===> phải lưu lại vào mảng
+//==> mấy cái button reset khổ vc    : phải lưu lại vào mảng đấy
+
+// if trong thời gian reset ý : phải cho busy = true : khi thực hiện hàm sau n(s) : mới thực sự busy=false
+
+
+
+; nói chung lưu lại là ổn ...... và busy khi settime là ok

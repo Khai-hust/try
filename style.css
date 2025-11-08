@@ -1,0 +1,284 @@
+.header {
+  background-color: rgba(242, 242, 105, 0.871);
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  width: 100%;
+  margin: 0;
+}
+.header__logo {
+  width: 300px;
+  height: 300px;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+/* --------------------------main1-------------------------- */
+.main1 {
+  width: 1170px;
+  max-width: calc(100% - 40px);
+  margin-left: auto;
+  margin-right: auto;
+}
+.main1__container {
+  display: flex;
+  gap: 30px;
+}
+.main1__calculator {
+  width: 50%;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  margin-top: 50px;
+  padding-bottom: 50px;
+  border-radius: 20px;
+  text-align: center;
+  background-color: rgb(138, 220, 192);
+}
+.main1__calculator--new {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  display: inline-flex;
+  background-color: rgb(126, 123, 123);
+  flex-direction: column;
+  align-items: center;
+  padding: 0 20px 20px 20px;
+  border-radius: 20px;
+  gap: 20px;
+}
+.main1__calculator--button--calculator {
+  text-align: center;
+  display: inline-grid;
+  grid-template-columns: repeat(4, 40px);
+  column-gap: 5px;
+  row-gap: 5px;
+  grid-template-rows: 5;
+}
+.main1__time--limit {
+  width: 50%;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  margin-top: 50px;
+  padding-bottom: 50px;
+  border-radius: 20px;
+  background-color: blanchedalmond;
+}
+.main1__time--container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.main1__time--icon {
+  width: 50px;
+  height: 50px;
+  margin-top: 40px;
+}
+.main1__time--box {
+  border-radius: 20px;
+  margin-top: 50px;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+  width: 200px;
+  height: 100px;
+  background-color: rgb(245, 103, 103);
+}
+.main1__time--label {
+  font-family: "Comic Neue", cursive;
+}
+.main1__announce {
+  margin-top: 50px;
+  font-size: 25px;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+/* --------------------------main2-------------------------- */
+.main2 {
+  width: 1170px;
+  max-width: calc(100% - 40px);
+  margin-left: auto;
+  margin-right: auto;
+}
+.main2__container {
+  display: flex;
+  gap: 30px;
+  height: 440px;
+}
+.main2__background {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 50%;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  margin-top: 50px;
+  padding-bottom: 50px;
+  border-radius: 20px;
+  text-align: center;
+  background-color: rgb(237, 151, 151);
+}
+.main2__quiz {
+  width: 50%;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  margin-top: 50px;
+  padding-bottom: 50px;
+  border-radius: 20px;
+  background-color: rgb(157, 155, 152);
+}
+.main2__quiz--container {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.main2__back--next {
+  width: 20px;
+  height: 20px;
+}
+.main2__quiz--box {
+  display: flex;
+}
+.main2__quiz--box--s {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.main2__box {
+  width: 230px;
+  height: 230px;
+  margin: 20px;
+  border-radius: 20px;
+  margin-top: 10px;
+  background-color: rgb(219, 255, 127);
+}
+.main2__box h3 {
+  height: 30%;
+  margin-top: 37px;
+}
+.main2__box button {
+  cursor: pointer;
+  margin: 10px;
+  background-color: azure;
+}
+.main2__button--quiz {
+  padding: 5px;
+}
+.quiz__overlay {
+  position: absolute;
+  display: flex;
+  border-radius: 20px;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(199, 135, 90);
+}
+/* --------------------------main3-------------------------- */
+.main3 {
+  width: 1170px;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: calc(100% - 40px);
+}
+.main3__container {
+  border-radius: 20px;
+  height: 500px;  margin-top: 40px;
+  background-color: rgb(244, 201, 164);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.main3__alert { 
+  font-size: 30px;
+  color: snow;
+  font-family: monospace;
+}
+.main3__alert--score {
+  font-size: 20px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.main3__score {
+  font-size: 30px;
+}
+.main3__rule {
+  padding: 10px 20px;
+  border-radius: 10px;
+  background-color: antiquewhite;
+}
+.main3__caro--button {
+  display: grid;
+  grid-template-columns: repeat(3, 70px);
+  grid-template-rows: 3;
+}
+.main3__player {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  background-color: rgb(83, 183, 86);
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  font-size: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.2s;
+}
+
+.main3__player:active {
+  transform: scale(0.9);
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.3);
+}
+
+.main3__button {
+  font-size: 50px;
+  border-radius: 3px;
+}
+/* --------------------------main4-------------------------- */
+.main4{
+  width: 1170px;
+  max-width: calc(100% - 40px);
+  margin-left: auto;margin-right: auto;
+}
+.main4__container{
+  margin-top: 50px;
+  display: flex;gap: 20%;
+}.main4__score{
+  font-size: 20px;font-family: sans-serif;
+}
+.main4__revoke {
+  width: 50px;
+  height: 50px;
+  border: 3px solid #3498db; /* khung vuông */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px; /* bo góc (nếu muốn) */
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* tam giác bên trong */
+.triangle {
+  width: 0;
+  height: 0;
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent;
+  border-left: 20px solid #3498db; /* màu tam giác */
+  transition: 0.3s;
+}
+
+/* hiệu ứng hover cho đẹp hơn */
+.main4__revoke:hover {
+  background-color: #3498db;
+}
+
+.main4__revoke:hover .triangle {
+  border-left-color: white; /* đổi màu tam giác khi hover */
+}
+
+.main4__button{
+  display: grid;margin-top: 50px;margin-bottom: 30px;
+  grid-template-columns: repeat(17,70px);
+  grid-template-rows: 8;
+}
+.main4__button--children:hover{
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
